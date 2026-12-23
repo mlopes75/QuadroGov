@@ -1,0 +1,17 @@
+LICENÇA DE SOFTWARE PROPRIETÁRIO E AVALIAÇÃO COMERCIAL — CIFRA-63
+Copyright (c) 2026 CIFRA-63. Todos os direitos reservados.
+
+1. CONCESSÃO DE AVALIAÇÃO (EDIÇÃO DEMONSTRAÇÃO)
+É concedida uma licença gratuita, não exclusiva e intransferível para instalar e executar a Edição de Demonstração exclusivamente para fins de avaliação técnica e comercial interna, sujeita aos limites funcionais embutidos no software.
+
+2. LICENÇA INTEGRAL DE PRODUÇÃO
+O uso comercial irrestrito em produção requer uma Licença Integral válida assinada criptograficamente pelo titular dos direitos autorais, vinculada ao Identificador de Hardware/Cofre (Vault ID), NIF da entidade licenciante e número máximo de postos Desktop e Mobile contratados.
+
+3. RESTRIÇÕES
+É estritamente proibido:
+(a) Redistribuir, sublicenciar, alugar ou comercializar cópias deste software sem autorização expressa por escrito;
+(b) Realizar engenharia reversa, descompilar ou tentar contornar os mecanismos de validação criptográfica de licença ou integridade SHA-256;
+(c) Clonar ou reutilizar uma licença integral em hardware ou entidade distinta daquela especificada na assinatura.
+
+4. ISENÇÃO DE GARANTIAS
+O software de demonstração é fornecido "tal como está" ("AS IS"), sem garantias expressas ou implícitas.
