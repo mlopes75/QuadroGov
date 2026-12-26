@@ -17,12 +17,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+
       - name: Vigiar Diário da República e converter CSVs
         run: node scripts/fiscal_dre_watcher.js
+
       - name: Publicar atualização em docs/fiscal_params.json
+        continue-on-error: true
         run: |
           git config user.name "QuadroGov Fiscal Bot"
           git config user.email "bot@quadrogov.local"
@@ -31,8 +35,10 @@ jobs:
             git commit -m "chore(fiscal): atualizar fiscal_params.json via DRE / CSV"
             git push
           fi
+
       - name: Abrir alerta no GitHub se sair diploma fiscal no DRE
         if: hashFiles('dre_alert_summary.md') != ''
+        continue-on-error: true
         uses: actions/github-script@v7
         with:
           script: |
