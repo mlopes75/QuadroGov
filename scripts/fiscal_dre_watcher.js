@@ -30,7 +30,19 @@ async function main() {
       if (!tables[tab]) tables[tab] = [];
       tables[tab].push({ ate, taxa, abater, dep });
     }
-    if (Object.keys(tables).length > 0) {
+    let validTable = Object.keys(tables).length > 0;
+    for (const [tabName, rows] of Object.entries(tables)) {
+      let prevAte = 0;
+      for (const r of rows) {
+        if (r.ate <= prevAte || r.taxa < 0 || r.taxa > 0.60 || r.abater < 0 || r.dep < 0) {
+          console.error(`CSV rejeitado (${file} - Tabela ${tabName}): linha inválida ou fora de ordem`, r);
+          validTable = false;
+          break;
+        }
+        prevAte = r.ate;
+      }
+    }
+    if (validTable) {
       current.published_at = new Date().toISOString().slice(0, 10);
       current.source_diploma = `Tabela AT convertida (${file})`;
       current[year] = {
