@@ -1,5 +1,6 @@
 # QuadroGov (QG) — Governança Corporativa & ERP Matricial
 
+
 > **🇺🇸 English Summary below** | Repositório oficial de distribuição de binários compilados e aplicação Web PWA do **QuadroGov (QG)**. *(Nota: Todo o código-fonte proprietário encontra-se protegido e excluído deste repositório público.)*
 
 ---
