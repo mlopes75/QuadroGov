@@ -1,0 +1,38 @@
+{
+  "published_at": "2026-01-02",
+  "source_diploma": "Tabelas Retenção IRS 2026/2027 (PT)",
+  "2026": {
+    "meal_cash": 6.15,
+    "meal_card": 10.46,
+    "tsu_employee": 0.11,
+    "tsu_employer": 0.2375,
+    "irs": {
+      "I": [
+        {"ate": 920, "taxa": 0.0, "abater": 0.0, "dep": 0.0},
+        {"ate": 1150, "taxa": 0.13, "abater": 119.60, "dep": 21.43},
+        {"ate": 1650, "taxa": 0.18, "abater": 177.10, "dep": 21.43},
+        {"ate": 2500, "taxa": 0.24, "abater": 276.10, "dep": 34.29},
+        {"ate": 999999, "taxa": 0.35, "abater": 551.10, "dep": 34.29}
+      ],
+      "II": [
+        {"ate": 980, "taxa": 0.0, "abater": 0.0, "dep": 0.0},
+        {"ate": 1350, "taxa": 0.11, "abater": 107.80, "dep": 42.86},
+        {"ate": 2200, "taxa": 0.17, "abater": 188.80, "dep": 42.86},
+        {"ate": 999999, "taxa": 0.28, "abater": 430.80, "dep": 42.86}
+      ],
+      "III": [
+        {"ate": 920, "taxa": 0.0, "abater": 0.0, "dep": 0.0},
+        {"ate": 1200, "taxa": 0.13, "abater": 119.60, "dep": 21.43},
+        {"ate": 2300, "taxa": 0.21, "abater": 215.60, "dep": 21.43},
+        {"ate": 999999, "taxa": 0.33, "abater": 491.60, "dep": 21.43}
+      ]
+    }
+  },
+  "2027": {
+    "meal_cash": 6.30,
+    "meal_card": 10.71,
+    "tsu_employee": 0.11,
+    "tsu_employer": 0.2375,
+    "irs": {}
+  }
+}
