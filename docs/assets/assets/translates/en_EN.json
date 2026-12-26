@@ -1,4 +1,4 @@
-﻿{
+{
     "nav_governance":  "People Management",
     "home_auth_badge":  "Active Authorization",
     "home_modules_unlocked":  "authorized modules",
@@ -782,5 +782,20 @@
     "ana_scope_exec":  "Executive Board \u0026 Management • 360° Consolidated View",
     "ana_tip_log":  "Log Consumption or Energy",
     "ana_btn_pdf":  "Generate PDF",
-    "ana_screen_title":  "Detailed Analytics • Consumption \u0026 Items"
+    "ana_screen_title":  "Detailed Analytics • Consumption \u0026 Items",
+  "audit_action_saved_draft": "Draft saved to vault",
+  "audit_action_submitted": "Submitted for validation",
+  "audit_action_revision_requested": "Revision requested by reviewer",
+  "audit_action_validated": "Validated by compliance",
+  "audit_action_published": "Cycle signed and published (SHA-256)",
+  "kpi_mediation_full": "Labor Mediation Resolution Rate",
+  "kpi_mediation_desc": "Percentage of internal labor disputes or complaints resolved through mediation within SLA.",
+  "Ativo Fixo & Depreciações": "Fixed Assets & Depreciation",
+  "Gestão de imobilizado e quotas mensais (642/438)": "Fixed asset register and monthly depreciation quotas (642/438)",
+  "Procurações & Mandatos": "Powers of Attorney & Mandates",
+  "Delegação de poderes, alçadas bancárias e validade": "Delegation of authority, banking limits and expiration",
+  "Frota, Manutenção & Calibrações": "Fleet, Maintenance & Calibrations",
+  "Controlo de IPO, revisões preventivas e calibrações": "Vehicle inspection (IPO), preventive maintenance and calibration tracking",
+  "Controlo Documental ISO": "ISO Document Control",
+  "Manuais, políticas e versionamento controlado (v1.0+)": "Manuals, policies and controlled versioning (v1.0+)"
 }

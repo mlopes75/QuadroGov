@@ -1,4 +1,4 @@
-﻿{
+{
     "nav_governance":  "Gestão de Pessoas",
     "home_auth_badge":  "Autorização Ativa",
     "home_modules_unlocked":  "módulos autorizados",
@@ -782,5 +782,20 @@
     "ana_scope_exec":  "Administração \u0026 Direção Executiva • Visão Consolidada 360°",
     "ana_tip_log":  "Registar Consumo ou Energia",
     "ana_btn_pdf":  "Gerar PDF",
-    "ana_screen_title":  "Análise Detalhada • Consumos \u0026 Artigos"
+    "ana_screen_title":  "Análise Detalhada • Consumos \u0026 Artigos",
+  "audit_action_saved_draft": "Rascunho guardado no cofre",
+  "audit_action_submitted": "Submetido para validação",
+  "audit_action_revision_requested": "Revisão solicitada pelo revisor",
+  "audit_action_validated": "Validado pela conformidade",
+  "audit_action_published": "Ciclo assinado e publicado (SHA-256)",
+  "kpi_mediation_full": "Taxa de Resolução de Mediação Laboral",
+  "kpi_mediation_desc": "Percentagem de conflitos laborais ou reclamações internas resolvidos internamente dentro do prazo SLA.",
+  "Ativo Fixo & Depreciações": "Ativo Fixo & Depreciações",
+  "Gestão de imobilizado e quotas mensais (642/438)": "Gestão de imobilizado e quotas mensais (642/438)",
+  "Procurações & Mandatos": "Procurações & Mandatos",
+  "Delegação de poderes, alçadas bancárias e validade": "Delegação de poderes, alçadas bancárias e validade",
+  "Frota, Manutenção & Calibrações": "Frota, Manutenção & Calibrações",
+  "Controlo de IPO, revisões preventivas e calibrações": "Controlo de IPO, revisões preventivas e calibrações",
+  "Controlo Documental ISO": "Controlo Documental ISO",
+  "Manuais, políticas e versionamento controlado (v1.0+)": "Manuais, políticas e versionamento controlado (v1.0+)"
 }
